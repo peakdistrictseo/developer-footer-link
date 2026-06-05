@@ -1,0 +1,14 @@
+{
+  "name": "peakdistrictseo/developer-footer-link",
+  "description": "A simple footer credit link package for PHP websites.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "PeakDistrictSEO\\DeveloperFooterLink\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  }
+}
